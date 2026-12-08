@@ -855,6 +855,131 @@
         }
       ]
     },
+    "police_commissionerate": {
+      "nameKey": "dept_police_commissionerate",
+      "icon": "👮",
+      "group": "police_city",
+      "websiteUrl": "https://bcp.karnataka.gov.in/",
+      "geodataUrl": "https://egazette.servantsofknowledge.in/details/in.gazette.karnataka_eo.2026-11-18.12898/",
+      "descriptionKey": "dept_police_commissionerate_desc",
+      "color": "#b91c1c",
+      "darkColor": "#fecaca",
+      "childDepartments": [
+        "police_city"
+      ],
+      "commonOfficials": [
+        {
+          "designation": "Chief Commissioner of Police, Bengaluru City",
+          "designationRegional": "ಮುಖ್ಯ ಪೊಲೀಸ್ ಆಯುಕ್ತರು, ಬೆಂಗಳೂರು ನಗರ",
+          "name": "R Hithendra, IPS",
+          "nameRegional": "ಆರ್ ಹಿತೇಂದ್ರ, ಐಪಿಎಸ್",
+          "phone": "08022260222",
+          "email": ""
+        },
+        {
+          "designation": "Additional Commissioner of Police (Intelligence)",
+          "designationRegional": "ಹೆಚ್ಚುವರಿ ಪೊಲೀಸ್ ಆಯುಕ್ತರು (ಗುಪ್ತಚರ)",
+          "name": "Raman Gupta, IPS",
+          "nameRegional": "ರಮಣ್ ಗುಪ್ತಾ, ಐಪಿಎಸ್",
+          "phone": "08022942254",
+          "email": ""
+        },
+        {
+          "designation": "Joint Commissioner of Police (Administration)",
+          "designationRegional": "ಜಂಟಿ ಪೊಲೀಸ್ ಆಯುಕ್ತರು (ಆಡಳಿತ)",
+          "name": "C Vamsi Krishna, IPS",
+          "nameRegional": "ಸಿ ವಂಶಿ ಕೃಷ್ಣ, ಐಪಿಎಸ್",
+          "phone": "08022268374",
+          "email": ""
+        },
+        {
+          "designation": "Deputy Commissioner of Police (Administration, In Charge)",
+          "designationRegional": "ಉಪ ಪೊಲೀಸ್ ಆಯುಕ್ತರು (ಆಡಳಿತ, ಪ್ರಭಾರ)",
+          "name": "Dr Ram L Arasiddi, IPS",
+          "nameRegional": "ಡಾ ರಾಮ್ ಎಲ್ ಅರಸಿದ್ದಿ, ಐಪಿಎಸ್",
+          "phone": "08022942358,9480801015",
+          "email": ""
+        },
+        {
+          "designation": "Deputy Commissioner of Police (Intelligence)",
+          "designationRegional": "ಉಪ ಪೊಲೀಸ್ ಆಯುಕ್ತರು (ಗುಪ್ತಚರ)",
+          "name": "Dr Ram L Arasiddi, IPS",
+          "nameRegional": "ಡಾ ರಾಮ್ ಎಲ್ ಅರಸಿದ್ದಿ, ಐಪಿಎಸ್",
+          "phone": "08022200920,9480801032",
+          "email": ""
+        },
+        {
+          "designation": "Deputy Commissioner of Police (Command Centre)",
+          "designationRegional": "ಉಪ ಪೊಲೀಸ್ ಆಯುಕ್ತರು (ಕಮಾಂಡ್ ಸೆಂಟರ್)",
+          "name": "Kshama Mishra, IPS",
+          "nameRegional": "ಕ್ಷಮಾ ಮಿಶ್ರಾ, ಐಪಿಎಸ್",
+          "phone": "08022202593,9480801092",
+          "email": ""
+        },
+        {
+          "designation": "Deputy Commissioner of Police (Crime-I)",
+          "designationRegional": "ಉಪ ಪೊಲೀಸ್ ಆಯುಕ್ತರು (ಅಪರಾಧ-I)",
+          "name": "R Srinivas Gowda, IPS",
+          "nameRegional": "ಆರ್ ಶ್ರೀನಿವಾಸ್ ಗೌಡ, ಐಪಿಎಸ್",
+          "phone": "08022200912",
+          "email": ""
+        },
+        {
+          "designation": "Deputy Commissioner of Police (Crime-II)",
+          "designationRegional": "ಉಪ ಪೊಲೀಸ್ ಆಯುಕ್ತರು (ಅಪರಾಧ-II)",
+          "name": "Raja Imam Kasim P, KSPS",
+          "nameRegional": "ರಾಜಾ ಇಮಾಮ್ ಕಾಸಿಮ್ ಪಿ, ಕೆಎಸ್‌ಪಿಎಸ್",
+          "phone": "08022942374",
+          "email": ""
+        },
+        {
+          "designation": "Deputy Commissioner of Police (VVIP)",
+          "designationRegional": "ಉಪ ಪೊಲೀಸ್ ಆಯುಕ್ತರು (ವಿವಿಐಪಿ)",
+          "name": "Dr Ram L Arasiddi, IPS",
+          "nameRegional": "ಡಾ ರಾಮ್ ಎಲ್ ಅರಸಿದ್ದಿ, ಐಪಿಎಸ್",
+          "phone": "08022942911,9480801022",
+          "email": ""
+        },
+        {
+          "designation": "Deputy Commissioner of Police (Control Room)",
+          "designationRegional": "ಉಪ ಪೊಲೀಸ್ ಆಯುಕ್ತರು (ನಿಯಂತ್ರಣ ಕೊಠಡಿ)",
+          "name": "Mohamed Ismail, KSPS",
+          "nameRegional": "ಮೊಹಮದ್ ಇಸ್ಮಾಯಿಲ್, ಕೆಎಸ್‌ಪಿಎಸ್",
+          "phone": "08022200914,9480801004",
+          "email": ""
+        },
+        {
+          "designation": "Deputy Commissioner of Police (Vidhana Soudha Security)",
+          "designationRegional": "ಉಪ ಪೊಲೀಸ್ ಆಯುಕ್ತರು (ವಿಧಾನಸೌಧ ಭದ್ರತೆ)",
+          "name": "Yogesha M, KSPS",
+          "nameRegional": "ಯೋಗೇಶ ಎಂ, ಕೆಎಸ್‌ಪಿಎಸ್",
+          "phone": "08022353128,9480801109",
+          "email": ""
+        }
+      ],
+      "contacts": [
+        {
+          "type": "phone",
+          "labelKey": "contact_helpline",
+          "value": "112"
+        },
+        {
+          "type": "twitter",
+          "labelKey": "contact_twitter",
+          "value": "BlrCityPolice"
+        },
+        {
+          "type": "phone",
+          "labelKey": "contact_police_24_hour",
+          "value": "08023061100"
+        }
+      ],
+      "sources": [
+        "https://egazette.servantsofknowledge.in/details/in.gazette.karnataka_eo.2026-11-18.12898/",
+        "https://indianexpress.com/article/cities/bangalore/r-hithendra-bengaluru-police-commissioner-seemant-kumar-singh-transferred-10968460/lite/",
+        "https://bcp.karnataka.gov.in/41/-senior-officers-list-/en"
+      ]
+    },
     "police_city": {
       "nameKey": "dept_police_city",
       "icon": "👮",
@@ -874,14 +999,25 @@
           "type": "twitter",
           "labelKey": "contact_twitter",
           "value": "BlrCityPolice"
+        },
+        {
+          "type": "phone",
+          "labelKey": "contact_police_24_hour",
+          "value": "08023061100"
         }
+      ],
+      "parentDepartment": "police_commissionerate",
+      "sources": [
+        "https://bcp.karnataka.gov.in/41/-senior-officers-list-/en",
+        "https://bcp.karnataka.gov.in/24/law-&-order-/en",
+        "https://ksp.karnataka.gov.in/pslocator/en"
       ]
     },
     "police_traffic_dcp": {
       "nameKey": "dept_police_traffic_dcp",
       "icon": "🚔",
       "group": "police_traffic",
-      "websiteUrl": "https://btp.karnataka.gov.in/btp_map_locations/en",
+      "websiteUrl": "https://bcp.karnataka.gov.in/26/traffic-/en",
       "geodataUrl": "https://btp.karnataka.gov.in/152/statistics/en",
       "descriptionKey": "dept_police_traffic_dcp_desc",
       "color": "#ef4444",
@@ -891,12 +1027,12 @@
       ],
       "commonOfficials": [
         {
-          "designation": "Joint Commissioner of Traffic",
-          "designationRegional": "ಜಂಟಿ ಪೊಲೀಸ್ ಆಯುಕ್ತರು (ಸಂಚಾರ)",
-          "name": "",
-          "nameRegional": "",
-          "phone": "9480801006",
-          "email": "addlcptrafficbcp@ksp.gov.in"
+          "designation": "Commissioner of Police (Traffic), Bengaluru City",
+          "designationRegional": "ಪೊಲೀಸ್ ಆಯುಕ್ತರು (ಸಂಚಾರ), ಬೆಂಗಳೂರು ನಗರ",
+          "name": "Hemant M Nimbalkar, IPS",
+          "nameRegional": "ಹೇಮಂತ್ ಎಂ ನಿಂಬಾಳ್ಕರ್, ಐಪಿಎಸ್",
+          "phone": "",
+          "email": ""
         }
       ],
       "contacts": [
@@ -920,13 +1056,19 @@
           "labelKey": "contact_twitter",
           "value": "blrcitytraffic"
         }
+      ],
+      "sources": [
+        "https://indianexpress.com/article/cities/bangalore/r-hithendra-bengaluru-police-commissioner-seemant-kumar-singh-transferred-10968460/lite/",
+        "https://bcp.karnataka.gov.in/41/-senior-officers-list-/en",
+        "https://bcp.karnataka.gov.in/26/traffic-/en",
+        "https://btp.karnataka.gov.in/btp_map_locations/en"
       ]
     },
     "police_traffic_acp": {
       "nameKey": "dept_police_traffic_acp",
       "icon": "🚔",
       "group": "police_traffic",
-      "websiteUrl": "https://btp.karnataka.gov.in/btp_map_locations/en",
+      "websiteUrl": "https://bcp.karnataka.gov.in/26/traffic-/en",
       "geodataUrl": "https://btp.karnataka.gov.in/152/statistics/en",
       "descriptionKey": "dept_police_traffic_acp_desc",
       "color": "#ef4444",
@@ -941,7 +1083,7 @@
           "designationRegional": "ಸಹಾಯಕ ಪೊಲೀಸ್ ಆಯುಕ್ತರು, ಸಂಚಾರ (ಯೋಜನೆ)",
           "name": "",
           "nameRegional": "",
-          "phone": "9480801809",
+          "phone": "08022942113,9480801809",
           "email": "abletrafficplanningbcp@ksp.gov.in"
         },
         {
@@ -959,13 +1101,17 @@
           "labelKey": "contact_helpline",
           "value": "112"
         }
+      ],
+      "sources": [
+        "https://bcp.karnataka.gov.in/26/traffic-/en",
+        "https://btp.karnataka.gov.in/btp_map_locations/en"
       ]
     },
     "police_traffic": {
       "nameKey": "dept_police_traffic",
       "icon": "🚔",
       "group": "police_traffic",
-      "websiteUrl": "https://btp.karnataka.gov.in/btp_map_locations/en",
+      "websiteUrl": "https://bcp.karnataka.gov.in/26/traffic-/en",
       "geodataUrl": "https://btp.karnataka.gov.in/152/statistics/en",
       "descriptionKey": "dept_police_traffic_desc",
       "color": "#ef4444",
@@ -992,13 +1138,17 @@
           "labelKey": "contact_twitter",
           "value": "blrcitytraffic"
         }
+      ],
+      "sources": [
+        "https://bcp.karnataka.gov.in/26/traffic-/en",
+        "https://btp.karnataka.gov.in/btp_map_locations/en"
       ]
     },
     "bda": {
       "nameKey": "dept_bda",
       "icon": "🏗️",
       "group": "bda",
-      "websiteUrl": "https://bdakarnataka.in/",
+      "websiteUrl": "https://www.bdakarnataka.in/contact",
       "geodataUrl": "https://bdakarnataka.in/api/media/bda-layouts/pdf_press_release/BDA_ZONE_MAP_1772690718245_827cc2bb.pdf",
       "descriptionKey": "dept_bda_desc",
       "color": "#8b5cf6",
@@ -1063,8 +1213,56 @@
         {
           "designation": "Chief Law Officer",
           "designationRegional": "ಮುಖ್ಯ ಕಾನೂನು ಅಧಿಕಾರಿ",
-          "name": "G K V Murthy",
-          "nameRegional": "ಜಿ ಕೆ ವಿ ಮೂರ್ತಿ",
+          "name": "Bannikatti Hanumanthappa R",
+          "nameRegional": "ಬನ್ನಿಕಟ್ಟಿ ಹನುಮಂತಪ್ಪ ಆರ್",
+          "phone": "",
+          "email": ""
+        },
+        {
+          "designation": "Deputy Secretary-1",
+          "designationRegional": "ಉಪ ಕಾರ್ಯದರ್ಶಿ-1",
+          "name": "Umesh D S, K.A.S",
+          "nameRegional": "ಉಮೇಶ್ ಡಿ.ಎಸ್, ಕೆ.ಎ.ಎಸ್",
+          "phone": "",
+          "email": ""
+        },
+        {
+          "designation": "Deputy Secretary-2",
+          "designationRegional": "ಉಪ ಕಾರ್ಯದರ್ಶಿ-2",
+          "name": "Prathiba R, K.A.S",
+          "nameRegional": "ಪ್ರತಿಭಾ ಆರ್, ಕೆ.ಎ.ಎಸ್",
+          "phone": "",
+          "email": ""
+        },
+        {
+          "designation": "Deputy Secretary-3",
+          "designationRegional": "ಉಪ ಕಾರ್ಯದರ್ಶಿ-3",
+          "name": "Vishnu Vardhana Reddy T S, K.A.S",
+          "nameRegional": "ವಿಷ್ಣು ವರ್ಧನ ರೆಡ್ಡಿ ಟಿ.ಎಸ್, ಕೆ.ಎ.ಎಸ್",
+          "phone": "",
+          "email": ""
+        },
+        {
+          "designation": "Deputy Secretary-4",
+          "designationRegional": "ಉಪ ಕಾರ್ಯದರ್ಶಿ-4",
+          "name": "G M Ravindra",
+          "nameRegional": "ಜಿ.ಎಂ. ರವೀಂದ್ರ",
+          "phone": "",
+          "email": ""
+        },
+        {
+          "designation": "Land Acquisition Officer",
+          "designationRegional": "ಭೂಸ್ವಾಧೀನ ಅಧಿಕಾರಿ",
+          "name": "Mamatha Kumari, K.A.S(IN CHARGE)",
+          "nameRegional": "ಮಮತಾ ಕುಮಾರಿ, ಕೆ.ಎ.ಎಸ್ (ಪ್ರಭಾರ)",
+          "phone": "",
+          "email": ""
+        },
+        {
+          "designation": "Additional Land Acquisition Officer",
+          "designationRegional": "ಹೆಚ್ಚುವರಿ ಭೂಸ್ವಾಧೀನ ಅಧಿಕಾರಿ",
+          "name": "Umesh J, K.A.S",
+          "nameRegional": "ಉಮೇಶ್ ಜೆ, ಕೆ.ಎ.ಎಸ್",
           "phone": "",
           "email": ""
         }
@@ -1103,6 +1301,11 @@
       ],
       "childDepartments": [
         "bda_subdivision"
+      ],
+      "sources": [
+        "https://www.bdakarnataka.in/api/pages/contact-us",
+        "https://www.bdakarnataka.in/api/media/e-auction/pdf_press_release/BDA_Auction_-_ENGLISH_%281%29_1796023677007_ad1d7744.pdf",
+        "https://www.bdakarnataka.in/documents/open-house-meeting-calendar.pdf"
       ]
     },
     "bda_subdivision": {
@@ -1373,6 +1576,17 @@
           "value": "comm@bbmp.gov.in"
         }
       ]
+    },
+    "labour_circle": {
+      "nameKey": "dept_labour_circle",
+      "icon": "👷",
+      "websiteUrl": "https://karmikaspandana.karnataka.gov.in/11/labour-inspector/en",
+      "geodataUrl": "https://karmikaspandana.karnataka.gov.in/11/labour-inspector/en",
+      "descriptionKey": "dept_labour_circle_desc",
+      "color": "#a16207",
+      "darkColor": "#fde047",
+      "sortBy": "boundaryNumber",
+      "contacts": []
     }
   }
 }

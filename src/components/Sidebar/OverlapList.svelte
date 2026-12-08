@@ -152,7 +152,13 @@
       group.entries.sort((a, b) => b.hierarchyDepth - a.hierarchyDepth);
     }
 
-    return [...groupMap.values()];
+    const groups = [...groupMap.values()];
+    const isLast = (group: OverlapGroup) =>
+      group.entries.some(entry => layers[entry.deptKey]?.sidebarLast);
+    return [
+      ...groups.filter(group => !isLast(group)),
+      ...groups.filter(group => isLast(group))
+    ];
   });
 
   let layerGroup: MapLayerGroup | null = null;
